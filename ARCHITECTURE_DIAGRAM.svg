@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000">
+  <defs>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6B1B9A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4A148C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="yellowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFC107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB300;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF5722;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E64A19;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Title -->
+  <text x="700" y="40" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="#6B1B9A" text-anchor="middle">
+    Nexity Consulting - Technical Architecture
+  </text>
+  
+  <!-- App Entry Point -->
+  <rect x="550" y="80" width="300" height="60" rx="10" fill="url(#purpleGrad)" filter="url(#shadow)"/>
+  <text x="700" y="115" font-family="Arial" font-size="18" fill="white" text-anchor="middle" font-weight="bold">App.jsx (Main Entry)</text>
+  
+  <!-- React Router -->
+  <rect x="550" y="180" width="300" height="50" rx="8" fill="#9C27B0" filter="url(#shadow)"/>
+  <text x="700" y="210" font-family="Arial" font-size="16" fill="white" text-anchor="middle">React Router</text>
+  
+  <!-- Layout Components -->
+  <g>
+    <!-- Header -->
+    <rect x="100" y="280" width="200" height="70" rx="8" fill="url(#yellowGrad)" filter="url(#shadow)"/>
+    <text x="200" y="310" font-family="Arial" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">Header</text>
+    <text x="200" y="330" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Navigation</text>
+    
+    <!-- Footer -->
+    <rect x="350" y="280" width="200" height="70" rx="8" fill="url(#yellowGrad)" filter="url(#shadow)"/>
+    <text x="450" y="310" font-family="Arial" font-size="16" fill="#333" text-anchor="middle" font-weight="bold">Footer</text>
+    <text x="450" y="330" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Contact & Links</text>
+    
+    <!-- Registration Modal -->
+    <rect x="850" y="280" width="200" height="70" rx="8" fill="url(#orangeGrad)" filter="url(#shadow)"/>
+    <text x="950" y="310" font-family="Arial" font-size="16" fill="white" text-anchor="middle" font-weight="bold">Registration Modal</text>
+    <text x="950" y="330" font-family="Arial" font-size="12" fill="white" text-anchor="middle">OTP Verification</text>
+  </g>
+  
+  <!-- Pages -->
+  <g>
+    <rect x="550" y="280" width="250" height="50" rx="8" fill="#E1D4F0" stroke="#6B1B9A" stroke-width="2"/>
+    <text x="675" y="310" font-family="Arial" font-size="14" fill="#6B1B9A" text-anchor="middle" font-weight="bold">Page Components</text>
+  </g>
+  
+  <!-- HomePage Components -->
+  <rect x="200" y="400" width="900" height="550" rx="12" fill="#f5f5f5" stroke="#6B1B9A" stroke-width="3" filter="url(#shadow)"/>
+  <text x="650" y="430" font-family="Arial" font-size="20" fill="#6B1B9A" text-anchor="middle" font-weight="bold">HomePage Components</text>
+  
+  <!-- Component Grid -->
+  <g>
+    <!-- Row 1 -->
+    <rect x="230" y="460" width="220" height="80" rx="8" fill="#9C27B0" filter="url(#shadow)"/>
+    <text x="340" y="495" font-family="Arial" font-size="14" fill="white" text-anchor="middle" font-weight="bold">HeroSlider</text>
+    <text x="340" y="515" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Auto-rotating slides</text>
+    
+    <rect x="480" y="460" width="220" height="80" rx="8" fill="#9C27B0" filter="url(#shadow)"/>
+    <text x="590" y="495" font-family="Arial" font-size="14" fill="white" text-anchor="middle" font-weight="bold">Monthly Highlights</text>
+    <text x="590" y="515" font-family="Arial" font-size="11" fill="white" text-anchor="middle">List with View All</text>
+    
+    <rect x="730" y="460" width="220" height="80" rx="8" fill="#9C27B0" filter="url(#shadow)"/>
+    <text x="840" y="495" font-family="Arial" font-size="14" fill="white" text-anchor="middle" font-weight="bold">Key Achievements</text>
+    <text x="840" y="515" font-family="Arial" font-size="11" fill="white" text-anchor="middle">News & Stories</text>
+    
+    <!-- Row 2 -->
+    <rect x="230" y="570" width="220" height="80" rx="8" fill="#764ba2" filter="url(#shadow)"/>
+    <text x="340" y="605" font-family="Arial" font-size="14" fill="white" text-anchor="middle" font-weight="bold">School Section</text>
+    <text x="340" y="625" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Carousel with controls</text>
+    
+    <rect x="480" y="570" width="220" height="80" rx="8" fill="#764ba2" filter="url(#shadow)"/>
+    <text x="590" y="605" font-family="Arial" font-size="14" fill="white" text-anchor="middle" font-weight="bold">FAQ Component</text>
+    <text x="590" y="625" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Accordion with tabs</text>
+    
+    <rect x="730" y="570" width="220" height="80" rx="8" fill="#764ba2" filter="url(#shadow)"/>
+    <text x="840" y="605" font-family="Arial" font-size="14" fill="white" text-anchor="middle" font-weight="bold">Apply Now</text>
+    <text x="840" y="625" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Contact form</text>
+  </g>
+  
+  <!-- Features Panel -->
+  <g>
+    <rect x="230" y="680" width="720" height="240" rx="10" fill="white" stroke="#6B1B9A" stroke-width="2" filter="url(#shadow)"/>
+    <text x="590" y="710" font-family="Arial" font-size="18" fill="#6B1B9A" text-anchor="middle" font-weight="bold">Key Features</text>
+    
+    <!-- Features List -->
+    <g font-family="Arial" font-size="13" fill="#333">
+      <circle cx="260" cy="740" r="5" fill="#4CAF50"/>
+      <text x="280" y="745">✓ Fully Responsive Design (Mobile, Tablet, Desktop)</text>
+      
+      <circle cx="260" cy="770" r="5" fill="#4CAF50"/>
+      <text x="280" y="775">✓ Interactive Components (Modals, Sliders, Accordions)</text>
+      
+      <circle cx="260" cy="800" r="5" fill="#4CAF50"/>
+      <text x="280" y="805">✓ Reusable Component Architecture</text>
+      
+      <circle cx="260" cy="830" r="5" fill="#4CAF50"/>
+      <text x="280" y="835">✓ Form Validation & OTP Verification</text>
+      
+      <circle cx="260" cy="860" r="5" fill="#4CAF50"/>
+      <text x="280" y="865">✓ Smooth Animations & Transitions</text>
+      
+      <circle cx="260" cy="890" r="5" fill="#4CAF50"/>
+      <text x="280" y="895">✓ Professional Purple Theme Matching Design</text>
+    </g>
+  </g>
+  
+  <!-- Connection Lines -->
+  <line x1="700" y1="140" x2="700" y2="180" stroke="#6B1B9A" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <line x1="700" y1="230" x2="200" y2="280" stroke="#6B1B9A" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="700" y1="230" x2="450" y2="280" stroke="#6B1B9A" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="700" y1="230" x2="675" y2="280" stroke="#6B1B9A" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="700" y1="230" x2="950" y2="280" stroke="#6B1B9A" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="675" y1="330" x2="650" y2="400" stroke="#6B1B9A" stroke-width="3" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#6B1B9A" />
+    </marker>
+  </defs>
+  
+  <!-- Technology Stack -->
+  <g>
+    <rect x="1100" y="280" width="250" height="350" rx="10" fill="white" stroke="#6B1B9A" stroke-width="2" filter="url(#shadow)"/>
+    <text x="1225" y="310" font-family="Arial" font-size="18" fill="#6B1B9A" text-anchor="middle" font-weight="bold">Tech Stack</text>
+    
+    <g font-family="Arial" font-size="14" fill="#333">
+      <rect x="1120" y="330" width="210" height="35" rx="5" fill="#E1D4F0"/>
+      <text x="1225" y="353" text-anchor="middle" font-weight="600">React 18</text>
+      
+      <rect x="1120" y="375" width="210" height="35" rx="5" fill="#E1D4F0"/>
+      <text x="1225" y="398" text-anchor="middle" font-weight="600">React Router v6</text>
+      
+      <rect x="1120" y="420" width="210" height="35" rx="5" fill="#E1D4F0"/>
+      <text x="1225" y="443" text-anchor="middle" font-weight="600">Vite Build Tool</text>
+      
+      <rect x="1120" y="465" width="210" height="35" rx="5" fill="#E1D4F0"/>
+      <text x="1225" y="488" text-anchor="middle" font-weight="600">CSS3 (Flexbox/Grid)</text>
+      
+      <rect x="1120" y="510" width="210" height="35" rx="5" fill="#E1D4F0"/>
+      <text x="1225" y="533" text-anchor="middle" font-weight="600">JavaScript ES6+</text>
+      
+      <rect x="1120" y="555" width="210" height="35" rx="5" fill="#E1D4F0"/>
+      <text x="1225" y="578" text-anchor="middle" font-weight="600">Responsive Design</text>
+    </g>
+  </g>
+  
+  <!-- Footer Text -->
+  <text x="700" y="980" font-family="Arial" font-size="14" fill="#666" text-anchor="middle">
+    Complete source code with full component structure and styling
+  </text>
+</svg>

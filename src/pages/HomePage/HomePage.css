@@ -1,0 +1,138 @@
+.home-page {
+  min-height: 100vh;
+}
+
+.banner-section {
+  background: linear-gradient(135deg, var(--primary-purple) 0%, var(--dark-purple) 100%);
+  padding: 60px 0;
+  margin: 30px 0;
+}
+
+.banner-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.banner-left h1 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.banner-left p {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.banner-right h2 {
+  color: white;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: right;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin: 40px 0;
+}
+
+.left-column,
+.right-column {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin: 40px 0;
+}
+
+.faq-column,
+.apply-column {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.show-more-section {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.btn-show-more {
+  background: white;
+  color: var(--primary-purple);
+  border: 2px solid var(--primary-purple);
+  padding: 12px 40px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-show-more:hover {
+  background: var(--primary-purple);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 27, 154, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .banner-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .banner-right h2 {
+    text-align: center;
+    font-size: 36px;
+  }
+
+  .banner-left h1 {
+    font-size: 32px;
+  }
+
+  .content-grid,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-section {
+    padding: 40px 0;
+  }
+
+  .banner-left h1 {
+    font-size: 28px;
+  }
+
+  .banner-left p {
+    font-size: 16px;
+  }
+
+  .banner-right h2 {
+    font-size: 28px;
+  }
+
+  .left-column,
+  .right-column,
+  .faq-column,
+  .apply-column {
+    padding: 20px;
+  }
+}

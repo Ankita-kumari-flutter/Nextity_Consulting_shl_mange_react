@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-purple: #6B1B9A;
+  --dark-purple: #4A148C;
+  --light-purple: #9C27B0;
+  --accent-yellow: #FFC107;
+  --accent-orange: #FF5722;
+  --accent-green: #4CAF50;
+  --text-dark: #333333;
+  --text-light: #FFFFFF;
+  --background-light: #F5F5F5;
+  --background-lavender: #E1D4F0;
+  --border-gray: #DDDDDD;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--background-light);
+  overflow-x: hidden;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary {
+  background-color: var(--primary-purple);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background-color: var(--dark-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 27, 154, 0.3);
+}
+
+.btn-secondary {
+  background-color: var(--accent-yellow);
+  color: var(--text-dark);
+}
+
+.btn-secondary:hover {
+  background-color: #FFB300;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+}
+
+.btn-success {
+  background-color: var(--accent-green);
+  color: var(--text-light);
+}
+
+.btn-success:hover {
+  background-color: #45A049;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background-color: var(--accent-orange);
+  color: var(--text-light);
+}
+
+.btn-danger:hover {
+  background-color: #E64A19;
+  transform: translateY(-2px);
+}
+
+.btn-application {
+  background-color: var(--accent-yellow);
+  color: var(--text-dark);
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}

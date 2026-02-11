@@ -1,0 +1,80 @@
+.monthly-highlights {
+  background: linear-gradient(135deg, #E1D4F0 0%, #D5C4E8 100%);
+  padding: 30px;
+  border-radius: 12px;
+  height: 100%;
+}
+
+.section-title {
+  color: var(--primary-purple);
+  font-size: 24px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.highlights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.highlight-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.highlight-item:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: translateX(5px);
+}
+
+.highlight-icon {
+  color: var(--primary-purple);
+  font-size: 14px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.highlight-text {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.btn-view-all {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary-purple);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-view-all:hover {
+  background: var(--dark-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(107, 27, 154, 0.3);
+}
+
+@media (max-width: 480px) {
+  .monthly-highlights {
+    padding: 20px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .highlight-text {
+    font-size: 13px;
+  }
+}

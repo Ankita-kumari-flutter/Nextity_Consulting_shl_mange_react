@@ -1,0 +1,52 @@
+graph TB
+    subgraph "Entry Point"
+        A[index.html] --> B[index.jsx]
+    end
+    
+    subgraph "Main Application"
+        B --> C[App.jsx]
+        C --> D[React Router]
+    end
+    
+    subgraph "Layout Components"
+        D --> E[Header]
+        D --> F[Footer]
+        D --> G[RegistrationModal]
+    end
+    
+    subgraph "Pages"
+        D --> H[HomePage]
+        D --> I[AboutPage]
+        D --> J[ProgramsPage]
+        D --> K[CareerPage]
+        D --> L[ContactPage]
+    end
+    
+    subgraph "HomePage Components"
+        H --> M[HeroSlider]
+        H --> N[MonthlyHighlights]
+        H --> O[KeyAchievements]
+        H --> P[SchoolSection]
+        H --> Q[FAQ]
+        H --> R[ApplyNow]
+    end
+    
+    subgraph "Styling"
+        S[App.css - Global Styles] --> C
+        T[Component-specific CSS] --> E
+        T --> F
+        T --> G
+        T --> M
+        T --> N
+        T --> O
+        T --> P
+        T --> Q
+        T --> R
+    end
+    
+    style A fill:#6B1B9A,stroke:#4A148C,stroke-width:2px,color:#fff
+    style C fill:#6B1B9A,stroke:#4A148C,stroke-width:2px,color:#fff
+    style H fill:#9C27B0,stroke:#6B1B9A,stroke-width:2px,color:#fff
+    style E fill:#FFC107,stroke:#FFB300,stroke-width:2px
+    style F fill:#FFC107,stroke:#FFB300,stroke-width:2px
+    style G fill:#FF5722,stroke:#E64A19,stroke-width:2px,color:#fff

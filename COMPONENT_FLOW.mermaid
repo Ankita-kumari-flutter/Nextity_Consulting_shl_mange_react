@@ -1,0 +1,56 @@
+graph LR
+    subgraph "User Interactions"
+        U1[User Visits Site]
+        U2[Click Register]
+        U3[Fill Form]
+        U4[Navigate Pages]
+        U5[Submit Application]
+    end
+    
+    subgraph "Component Flow"
+        U1 --> APP[App Component]
+        APP --> ROUTER[React Router]
+        
+        ROUTER --> HEADER[Header Component]
+        ROUTER --> PAGE[Page Components]
+        ROUTER --> FOOTER[Footer Component]
+        
+        U2 --> HEADER
+        HEADER --> MODAL[Registration Modal]
+        
+        U3 --> MODAL
+        MODAL --> FORM1[Form Fields]
+        FORM1 --> OTP[OTP Verification]
+        OTP --> SUCCESS[Success Message]
+        
+        PAGE --> HOME[HomePage]
+        PAGE --> OTHER[Other Pages]
+        
+        HOME --> SLIDER[Hero Slider]
+        HOME --> HIGHLIGHTS[Monthly Highlights]
+        HOME --> ACHIEVE[Key Achievements]
+        HOME --> SCHOOL[School Section]
+        HOME --> FAQCOMP[FAQ Component]
+        HOME --> APPLY[Apply Now Form]
+        
+        U5 --> APPLY
+        APPLY --> SUBMIT[Form Submission]
+    end
+    
+    subgraph "State Management"
+        STATE1[Modal Open/Close State]
+        STATE2[Form Data State]
+        STATE3[Active Slide State]
+        STATE4[Active Question State]
+        
+        MODAL -.-> STATE1
+        FORM1 -.-> STATE2
+        SLIDER -.-> STATE3
+        FAQCOMP -.-> STATE4
+    end
+    
+    style APP fill:#6B1B9A,stroke:#4A148C,stroke-width:3px,color:#fff
+    style MODAL fill:#FF5722,stroke:#E64A19,stroke-width:2px,color:#fff
+    style HOME fill:#9C27B0,stroke:#6B1B9A,stroke-width:2px,color:#fff
+    style HEADER fill:#FFC107,stroke:#FFB300,stroke-width:2px
+    style FOOTER fill:#FFC107,stroke:#FFB300,stroke-width:2px
